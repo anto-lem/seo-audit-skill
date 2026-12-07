@@ -1,4 +1,4 @@
-# Vision Production — Agent d'audit numérique complet
+Agent d'audit numérique complet
 
 Ce repo contient un **agent Claude Code** : un agent autonome qui fait l'audit numérique complet d'une entreprise — site web, réseaux sociaux, réputation en ligne, SEO technique, on-page/contenu, backlinks, concurrence, et GEO/AEO (visibilité dans les réponses d'IA type ChatGPT/Perplexity/AI Overviews).
 
