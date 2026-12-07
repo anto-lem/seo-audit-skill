@@ -23,7 +23,7 @@ Ce repo est structuré comme un plugin Claude Code (`.claude-plugin/plugin.json`
 /plugin install seo-audit-skill@seo-audit-skill
 ```
 
-Le repo étant **privé**, il faut que la personne qui installe ait accès en lecture au repo GitHub (Antoine doit l'ajouter comme collaborateur sur `anto-lem/seo-audit-skill`) et que git/`gh` soit authentifié sur sa machine avec ce compte — sinon la commande échoue à l'étape du clone, pas silencieusement.
+Le repo est **public** : aucune autorisation ni authentification GitHub n'est nécessaire pour l'installer.
 
 Une fois installé, l'agent apparaît directement dans la liste des agents disponibles — aucune étape manuelle supplémentaire, et ça marche pareil pour tout le monde à l'agence.
 
@@ -64,6 +64,6 @@ agents/
 └── entreprise-audit-complet.md   ← l'agent complet, un seul fichier autonome
 ```
 
-## Partager l'accès à quelqu'un d'autre à l'agence
+## Partager l'outil
 
-Le repo est privé — pour qu'une autre personne (à l'interne, comme un contractant de confiance) puisse faire `/plugin marketplace add`, elle doit être ajoutée comme collaborateur : Settings → Collaborators sur la page GitHub du repo, ou `gh repo add-collaborator anto-lem/seo-audit-skill <son-username-github>`. Sans ça, la commande d'installation échoue à l'authentification même si elle connaît le nom du repo.
+Le repo est public : il suffit de donner les deux commandes d'installation ci-dessus. Pour proposer une modification, ouvrir une issue ou une pull request.
